@@ -8,7 +8,7 @@ public class Arsenal : ModuleRules
 	public Arsenal(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
-		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_7;
+		IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
         		
         // [CD/CI] For Code Coverage to run properly you can toggle optimization based on a custom flag: WITH_COVERAGE=1
         // To Activate, run build with: -define:WITH_COVERAGE=1
